@@ -395,7 +395,7 @@ export default function WeddingInvitation() {
               onEnded={() => setIsOpened(true)}
               onError={(e) => { console.error("Video error:", e); setIsOpened(true); }}
             >
-              <source src="/Cartoon_wedding_image_animation_f6f69a15.mp4" type="video/mp4" />
+              <source src="/Animate_cartoon_wedding_image_27717972.mp4" type="video/mp4" />
             </video>
 
             {!hasStarted && (
